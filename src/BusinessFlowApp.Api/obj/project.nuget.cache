@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "XdnSHzXJi24=",
+  "success": true,
+  "projectFilePath": "C:\\2026Projects\\BusinessFlowApp\\src\\BusinessFlowApp.Api\\BusinessFlowApp.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Migue\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.3\\microsoft.aspnetcore.openapi.10.0.3.nupkg.sha512",
+    "C:\\Users\\Migue\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
