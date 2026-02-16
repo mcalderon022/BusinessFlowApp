@@ -1,0 +1,9 @@
+USE BusinessFlowDb;
+
+CREATE TABLE IF NOT EXISTS Messages (
+    Id INT AUTO_INCREMENT PRIMARY KEY,
+    InstagramId VARCHAR(100),
+    SenderId VARCHAR(100),
+    Content TEXT,
+    ReceivedAt DATETIME DEFAULT CURRENT_TIMESTAMP
+);
